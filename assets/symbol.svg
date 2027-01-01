@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="140 40 360 380" role="img" aria-label="Bibbia Chiara — proposta A">
+  <!-- Conceito supervisionado PC001. Converter texto em curvas após aprovação e instalação da fonte. -->
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M170 330 V210 a150 150 0 0 1 300 0 V330" stroke="#B9975B" stroke-width="7"/>
+    <circle cx="320" cy="128" r="27" fill="#B9975B" stroke="none"/>
+    <path d="M320 168 C 285 225, 360 258, 322 338" stroke="#B9975B" stroke-width="9"/>
+    <!-- ramos de oliveira -->
+    <g stroke="#46523A" stroke-width="5">
+      <path d="M252 318 C 238 262, 232 222, 240 178"/>
+      <path d="M388 318 C 402 262, 408 222, 400 178"/>
+    </g>
+    <g fill="#46523A" stroke="none">
+      <ellipse cx="228" cy="196" rx="13" ry="30" transform="rotate(-28 228 196)"/>
+      <ellipse cx="256" cy="214" rx="12" ry="28" transform="rotate(24 256 214)"/>
+      <ellipse cx="226" cy="248" rx="13" ry="30" transform="rotate(-30 226 248)"/>
+      <ellipse cx="254" cy="268" rx="12" ry="27" transform="rotate(26 254 268)"/>
+      <ellipse cx="412" cy="196" rx="13" ry="30" transform="rotate(28 412 196)"/>
+      <ellipse cx="384" cy="214" rx="12" ry="28" transform="rotate(-24 384 214)"/>
+      <ellipse cx="414" cy="248" rx="13" ry="30" transform="rotate(30 414 248)"/>
+      <ellipse cx="386" cy="268" rx="12" ry="27" transform="rotate(-26 386 268)"/>
+    </g>
+    <!-- livro aberto -->
+    <path d="M196 292 L320 326 L320 392 L196 358 Z" stroke="#46523A" stroke-width="8" fill="#FFFDF8"/>
+    <path d="M444 292 L320 326 L320 392 L444 358 Z" stroke="#46523A" stroke-width="8" fill="#FFFDF8"/>
+    <path d="M212 322 C 252 308, 292 314, 318 332" stroke="#9AA88A" stroke-width="5"/>
+    <path d="M428 322 C 388 308, 348 314, 322 332" stroke="#9AA88A" stroke-width="5"/>
+  </g>
+</svg>
