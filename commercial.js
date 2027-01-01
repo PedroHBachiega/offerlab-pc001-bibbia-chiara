@@ -8,7 +8,6 @@ window.bibbiaCommercial = Object.freeze({
   financingNote: "Il checkout Hotmart può mostrare opzioni Klarna, come il pagamento a rate o differito, secondo disponibilità, idoneità e condizioni indicate al checkout.",
   refundPolicy: "Garanzia di 15 giorni",
   support: null,
-  seller: "Pedro Henrique Bachiega",
+  seller: null,
   legalLinks: { terms: null, privacy: null, refunds: null },
 });
-
